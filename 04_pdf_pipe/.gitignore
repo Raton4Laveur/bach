@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/pdfs/
+data/*.db
+data/*.db-*
+data/download_log.csv
+data/failed_for_manual_review.csv
+.env

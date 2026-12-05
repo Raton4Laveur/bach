@@ -1,0 +1,2 @@
+# Terms that must NEVER be used in a query (one per line), e.g. noisy synonyms from Datamuse.
+# After editing run:  python run.py expand --refresh

@@ -1,0 +1,4 @@
+# Optional: language guess for records WITHOUT a language field (flags only, never drops).
+# Install ONE of them if you want it; the pipeline works without.
+# lingua-language-detector>=2.0
+# langdetect>=1.0.9

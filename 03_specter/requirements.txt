@@ -1,0 +1,10 @@
+torch
+transformers
+adapters
+numpy
+pandas
+tqdm
+bertopic
+umap-learn
+hdbscan
+keybert

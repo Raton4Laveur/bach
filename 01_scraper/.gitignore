@@ -1,0 +1,12 @@
+.env
+.auth/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+01_search/
+02_screen/
+exports/
+terms_extra.json.bak

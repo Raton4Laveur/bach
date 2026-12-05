@@ -1,0 +1,37 @@
+{
+  "blocks": {
+    "online": [
+      "online",
+      "digital"
+    ],
+    "couple": [
+      "couple",
+      "dyad"
+    ],
+    "intervention": [
+      "intervention"
+    ],
+    "health": [
+      "health"
+    ],
+    "outcome": [
+      "effect",
+      "outcome"
+    ],
+    "satisfaction": [
+      "satisfaction"
+    ]
+  },
+  "topics": [
+    "psychology",
+    "health",
+    "relationship"
+  ],
+  "min_blocks": 6,
+  "required": [],
+  "target": [
+    100000,
+    1000000
+  ],
+  "min_score": 0.5
+}

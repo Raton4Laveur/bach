@@ -1,0 +1,6 @@
+urllib3>=2.0
+certifi
+python-dotenv>=1.0.0
+# Optional, only for remote storage (see README -> "Remote storage"):
+# boto3
+
